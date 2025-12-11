@@ -22,7 +22,7 @@
 ### 3. Cargar el Código del Juego
 
 
-2. Copiar el código fuente del juego: [snake.s](link/al/codigo/snake.s)
+2. Copiar el código fuente del juego: [snake.s](https://github.com/MelanieEH01/Proyecto_1_Snake/blob/main/snake.s)
 
 ![Editor con código cargado](figs/3.png)
 
@@ -55,10 +55,7 @@ Usa el **D-Pad 0** para controlar la dirección de la serpiente:
 | → RIGHT | Mover hacia la derecha |
 
 
-## Información Adicional
 
-- Documentación oficial de Ripes: [https://ripes.me](https://ripes.me)
-- Repositorio del proyecto: [GitHub - Ripes](https://github.com/mortbopet/Ripes)
 
 
 # Parte 2: Compilación mediante scripting 
