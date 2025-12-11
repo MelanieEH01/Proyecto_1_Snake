@@ -61,7 +61,7 @@ Usa el **D-Pad 0** para controlar la dirección de la serpiente:
 - Repositorio del proyecto: [GitHub - Ripes](https://github.com/mortbopet/Ripes)
 
 
-## Parte 2: Compilación mediante scripting 
+# Parte 2: Compilación mediante scripting 
 
 El trabajo correspondiente a la Parte 2 de la asignación fue desarrollado íntegramente dentro del servidor provisto para el curso, utilizando el toolchain de RISC-V instalado en el entorno. 
 
